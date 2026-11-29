@@ -1,0 +1,5 @@
+django
+flagsmith
+pytest
+pytest-django
+python-dotenv
