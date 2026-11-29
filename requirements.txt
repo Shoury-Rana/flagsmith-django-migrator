@@ -1,0 +1,6 @@
+django
+flagsmith
+pytest
+pytest-django
+python-dotenv
+skills-ref @ git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref
